@@ -1,0 +1,1161 @@
+{
+  "de_home_storage_annualized_per_10000_systems_by_assumed_reporting_fraction": {
+    "1": 0.456805,
+    "1/2": 0.91361,
+    "1/4": 1.82722,
+    "3/4": 0.609073
+  },
+  "dk_all_settings_electric_hybrid_vs_other_frequency_ratio": 0.25,
+  "dk_all_settings_severity_ratio_for_equal_harm": 4.0,
+  "dk_parking_electric_or_hybrid_residential_overlap_bounds_known_classes": [
+    0,
+    5
+  ],
+  "dk_parking_events_per_10000_h": null,
+  "dk_parking_sensitivities": {
+    "battery_ev": {
+      "extra_comparator": {
+        "parity_exposure_pct": 11.111111,
+        "scenarios": [
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 2.375,
+            "rate_ratio": 2.375
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 4.75,
+            "rate_ratio": 2.375
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 9.5,
+            "rate_ratio": 2.375
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 19.0,
+            "rate_ratio": 2.375
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 1.125,
+            "rate_ratio": 1.125
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 2.25,
+            "rate_ratio": 1.125
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 4.5,
+            "rate_ratio": 1.125
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 9.0,
+            "rate_ratio": 1.125
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.708333,
+            "rate_ratio": 0.708333
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 1.416667,
+            "rate_ratio": 0.708333
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 2.833333,
+            "rate_ratio": 0.708333
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 5.666667,
+            "rate_ratio": 0.708333
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.5,
+            "rate_ratio": 0.5
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 1.0,
+            "rate_ratio": 0.5
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 2.0,
+            "rate_ratio": 0.5
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 4.0,
+            "rate_ratio": 0.5
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.375,
+            "rate_ratio": 0.375
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 0.75,
+            "rate_ratio": 0.375
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 1.5,
+            "rate_ratio": 0.375
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 3.0,
+            "rate_ratio": 0.375
+          }
+        ]
+      },
+      "extra_exposed": {
+        "parity_exposure_pct": 13.888889,
+        "scenarios": [
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 3.064516,
+            "rate_ratio": 3.064516
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 6.129032,
+            "rate_ratio": 3.064516
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 12.258065,
+            "rate_ratio": 3.064516
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 24.516129,
+            "rate_ratio": 3.064516
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 1.451613,
+            "rate_ratio": 1.451613
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 2.903226,
+            "rate_ratio": 1.451613
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 5.806452,
+            "rate_ratio": 1.451613
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 11.612903,
+            "rate_ratio": 1.451613
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.913978,
+            "rate_ratio": 0.913978
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 1.827957,
+            "rate_ratio": 0.913978
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 3.655914,
+            "rate_ratio": 0.913978
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 7.311828,
+            "rate_ratio": 0.913978
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.645161,
+            "rate_ratio": 0.645161
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 1.290323,
+            "rate_ratio": 0.645161
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 2.580645,
+            "rate_ratio": 0.645161
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 5.16129,
+            "rate_ratio": 0.645161
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.483871,
+            "rate_ratio": 0.483871
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 0.967742,
+            "rate_ratio": 0.483871
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 1.935484,
+            "rate_ratio": 0.483871
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 3.870968,
+            "rate_ratio": 0.483871
+          }
+        ]
+      },
+      "unassigned": {
+        "parity_exposure_pct": 11.428571,
+        "scenarios": [
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 2.451613,
+            "rate_ratio": 2.451613
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 4.903226,
+            "rate_ratio": 2.451613
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 9.806452,
+            "rate_ratio": 2.451613
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 19.612903,
+            "rate_ratio": 2.451613
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 1.16129,
+            "rate_ratio": 1.16129
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 2.322581,
+            "rate_ratio": 1.16129
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 4.645161,
+            "rate_ratio": 1.16129
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 9.290323,
+            "rate_ratio": 1.16129
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.731183,
+            "rate_ratio": 0.731183
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 1.462366,
+            "rate_ratio": 0.731183
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 2.924731,
+            "rate_ratio": 0.731183
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 5.849462,
+            "rate_ratio": 0.731183
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.516129,
+            "rate_ratio": 0.516129
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 1.032258,
+            "rate_ratio": 0.516129
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 2.064516,
+            "rate_ratio": 0.516129
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 4.129032,
+            "rate_ratio": 0.516129
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.387097,
+            "rate_ratio": 0.387097
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 0.774194,
+            "rate_ratio": 0.387097
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 1.548387,
+            "rate_ratio": 0.387097
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 3.096774,
+            "rate_ratio": 0.387097
+          }
+        ]
+      }
+    },
+    "combined": {
+      "extra_comparator": {
+        "parity_exposure_pct": 13.513514,
+        "scenarios": [
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 2.96875,
+            "rate_ratio": 2.96875
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 5.9375,
+            "rate_ratio": 2.96875
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 11.875,
+            "rate_ratio": 2.96875
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 23.75,
+            "rate_ratio": 2.96875
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 1.40625,
+            "rate_ratio": 1.40625
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 2.8125,
+            "rate_ratio": 1.40625
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 5.625,
+            "rate_ratio": 1.40625
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 11.25,
+            "rate_ratio": 1.40625
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.885417,
+            "rate_ratio": 0.885417
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 1.770833,
+            "rate_ratio": 0.885417
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 3.541667,
+            "rate_ratio": 0.885417
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 7.083333,
+            "rate_ratio": 0.885417
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.625,
+            "rate_ratio": 0.625
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 1.25,
+            "rate_ratio": 0.625
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 2.5,
+            "rate_ratio": 0.625
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 5.0,
+            "rate_ratio": 0.625
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.46875,
+            "rate_ratio": 0.46875
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 0.9375,
+            "rate_ratio": 0.46875
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 1.875,
+            "rate_ratio": 0.46875
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 3.75,
+            "rate_ratio": 0.46875
+          }
+        ]
+      },
+      "extra_exposed": {
+        "parity_exposure_pct": 16.216216,
+        "scenarios": [
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 3.677419,
+            "rate_ratio": 3.677419
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 7.354839,
+            "rate_ratio": 3.677419
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 14.709677,
+            "rate_ratio": 3.677419
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 29.419355,
+            "rate_ratio": 3.677419
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 1.741935,
+            "rate_ratio": 1.741935
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 3.483871,
+            "rate_ratio": 1.741935
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 6.967742,
+            "rate_ratio": 1.741935
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 13.935484,
+            "rate_ratio": 1.741935
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 1.096774,
+            "rate_ratio": 1.096774
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 2.193548,
+            "rate_ratio": 1.096774
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 4.387097,
+            "rate_ratio": 1.096774
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 8.774194,
+            "rate_ratio": 1.096774
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.774194,
+            "rate_ratio": 0.774194
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 1.548387,
+            "rate_ratio": 0.774194
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 3.096774,
+            "rate_ratio": 0.774194
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 6.193548,
+            "rate_ratio": 0.774194
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.580645,
+            "rate_ratio": 0.580645
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 1.16129,
+            "rate_ratio": 0.580645
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 2.322581,
+            "rate_ratio": 0.580645
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 4.645161,
+            "rate_ratio": 0.580645
+          }
+        ]
+      },
+      "unassigned": {
+        "parity_exposure_pct": 13.888889,
+        "scenarios": [
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 3.064516,
+            "rate_ratio": 3.064516
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 6.129032,
+            "rate_ratio": 3.064516
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 12.258065,
+            "rate_ratio": 3.064516
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 24.516129,
+            "rate_ratio": 3.064516
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 1.451613,
+            "rate_ratio": 1.451613
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 2.903226,
+            "rate_ratio": 1.451613
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 5.806452,
+            "rate_ratio": 1.451613
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 11.612903,
+            "rate_ratio": 1.451613
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.913978,
+            "rate_ratio": 0.913978
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 1.827957,
+            "rate_ratio": 0.913978
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 3.655914,
+            "rate_ratio": 0.913978
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 7.311828,
+            "rate_ratio": 0.913978
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.645161,
+            "rate_ratio": 0.645161
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 1.290323,
+            "rate_ratio": 0.645161
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 2.580645,
+            "rate_ratio": 0.645161
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 5.16129,
+            "rate_ratio": 0.645161
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.483871,
+            "rate_ratio": 0.483871
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 0.967742,
+            "rate_ratio": 0.483871
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 1.935484,
+            "rate_ratio": 0.483871
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 3.870968,
+            "rate_ratio": 0.483871
+          }
+        ]
+      }
+    },
+    "hybrid": {
+      "extra_comparator": {
+        "parity_exposure_pct": 3.030303,
+        "scenarios": [
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.59375,
+            "rate_ratio": 0.59375
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 1.1875,
+            "rate_ratio": 0.59375
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 2.375,
+            "rate_ratio": 0.59375
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 4.75,
+            "rate_ratio": 0.59375
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.28125,
+            "rate_ratio": 0.28125
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 0.5625,
+            "rate_ratio": 0.28125
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 1.125,
+            "rate_ratio": 0.28125
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 2.25,
+            "rate_ratio": 0.28125
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.177083,
+            "rate_ratio": 0.177083
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 0.354167,
+            "rate_ratio": 0.177083
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 0.708333,
+            "rate_ratio": 0.177083
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 1.416667,
+            "rate_ratio": 0.177083
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.125,
+            "rate_ratio": 0.125
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 0.25,
+            "rate_ratio": 0.125
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 0.5,
+            "rate_ratio": 0.125
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 1.0,
+            "rate_ratio": 0.125
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.09375,
+            "rate_ratio": 0.09375
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 0.1875,
+            "rate_ratio": 0.09375
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 0.375,
+            "rate_ratio": 0.09375
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 0.75,
+            "rate_ratio": 0.09375
+          }
+        ]
+      },
+      "extra_exposed": {
+        "parity_exposure_pct": 6.060606,
+        "scenarios": [
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 1.225806,
+            "rate_ratio": 1.225806
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 2.451613,
+            "rate_ratio": 1.225806
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 4.903226,
+            "rate_ratio": 1.225806
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 9.806452,
+            "rate_ratio": 1.225806
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.580645,
+            "rate_ratio": 0.580645
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 1.16129,
+            "rate_ratio": 0.580645
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 2.322581,
+            "rate_ratio": 0.580645
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 4.645161,
+            "rate_ratio": 0.580645
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.365591,
+            "rate_ratio": 0.365591
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 0.731183,
+            "rate_ratio": 0.365591
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 1.462366,
+            "rate_ratio": 0.365591
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 2.924731,
+            "rate_ratio": 0.365591
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.258065,
+            "rate_ratio": 0.258065
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 0.516129,
+            "rate_ratio": 0.258065
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 1.032258,
+            "rate_ratio": 0.258065
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 2.064516,
+            "rate_ratio": 0.258065
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.193548,
+            "rate_ratio": 0.193548
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 0.387097,
+            "rate_ratio": 0.193548
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 0.774194,
+            "rate_ratio": 0.193548
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 1.548387,
+            "rate_ratio": 0.193548
+          }
+        ]
+      },
+      "unassigned": {
+        "parity_exposure_pct": 3.125,
+        "scenarios": [
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.612903,
+            "rate_ratio": 0.612903
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 1.225806,
+            "rate_ratio": 0.612903
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 2.451613,
+            "rate_ratio": 0.612903
+          },
+          {
+            "assumed_exposure_pct": 5,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 4.903226,
+            "rate_ratio": 0.612903
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.290323,
+            "rate_ratio": 0.290323
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 0.580645,
+            "rate_ratio": 0.290323
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 1.16129,
+            "rate_ratio": 0.290323
+          },
+          {
+            "assumed_exposure_pct": 10,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 2.322581,
+            "rate_ratio": 0.290323
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.182796,
+            "rate_ratio": 0.182796
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 0.365591,
+            "rate_ratio": 0.182796
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 0.731183,
+            "rate_ratio": 0.182796
+          },
+          {
+            "assumed_exposure_pct": 15,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 1.462366,
+            "rate_ratio": 0.182796
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.129032,
+            "rate_ratio": 0.129032
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 0.258065,
+            "rate_ratio": 0.129032
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 0.516129,
+            "rate_ratio": 0.129032
+          },
+          {
+            "assumed_exposure_pct": 20,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 1.032258,
+            "rate_ratio": 0.129032
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 1,
+            "harm_ratio": 0.096774,
+            "rate_ratio": 0.096774
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 2,
+            "harm_ratio": 0.193548,
+            "rate_ratio": 0.096774
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 4,
+            "harm_ratio": 0.387097,
+            "rate_ratio": 0.096774
+          },
+          {
+            "assumed_exposure_pct": 25,
+            "assumed_severity_ratio": 8,
+            "harm_ratio": 0.774194,
+            "rate_ratio": 0.096774
+          }
+        ]
+      }
+    }
+  },
+  "dk_parking_unassigned": 1,
+  "freeze_sha256": "305c38076bc38e52e5ca3abb1d85202c4ee2e82c6f7c1bf6f3ab3b7fe395f291",
+  "garage_hypothesis": "unidentified",
+  "study": "en08/garage-exposure/1.0.0",
+  "unidentified": {
+    "Age-, use- and chemistry-adjusted severity": null,
+    "Battery origin": null,
+    "Charging vs parked exposure": null,
+    "Garage configuration": null,
+    "Matched co-installation exposure": null,
+    "Motor-specific strata": null,
+    "Shock injuries": null
+  }
+}

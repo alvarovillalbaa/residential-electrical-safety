@@ -1,0 +1,55 @@
+{
+  "study": "en08/garage-exposure/1.0.0",
+  "question": "Do available observations identify a higher fire rate or higher expected harm in a home with an EV or stationary battery? Treat motor type as a candidate covariate.",
+  "primary": "Estimate exposure thresholds at which the sign of a descriptive comparison reverses. Rate estimates require matched setting and exposure. Separate event frequency, attribution, severity and combined household risk. No pooled international estimator.",
+  "denmark_parking_2017_2025": {
+    "source": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forskning-statistik-og-analyse/2026/-faktaark-p-anlag-.pdf",
+    "total": 37,
+    "conventional": 31,
+    "battery_ev": 4,
+    "hybrid": 1,
+    "residential_affiliation": 18,
+    "multiple_vehicles": 4,
+    "parking_hours": null
+  },
+  "denmark_all_2025": {
+    "source": "https://www.brs.dk/da/nyheder/2026/data-fra-beredskabsstyrelsen-viser-at-el--og-hybridbiler-gar-sjaldnere-i-brand-end-fossilbiler/",
+    "electric_hybrid_per_10000": "1.0",
+    "other_per_10000": "4.0",
+    "electric_hybrid_count": 62
+  },
+  "germany_home_storage_2023": {
+    "source": "https://publications.rwth-aachen.de/record/1010799/files/1010799.pdf",
+    "observed_through_Nov_8": 32,
+    "annualized_count": "37.5",
+    "average_installed": 820919
+  },
+  "denmark_exposure_share_grid_pct": [
+    5,
+    10,
+    15,
+    20,
+    25
+  ],
+  "severity_multipliers": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "germany_reporting_fraction": [
+    "1",
+    "3/4",
+    "1/2",
+    "1/4"
+  ],
+  "exclusions": [
+    "Charging vs parked exposure",
+    "Garage configuration",
+    "Motor-specific strata",
+    "Matched co-installation exposure",
+    "Shock injuries",
+    "Battery origin",
+    "Age-, use- and chemistry-adjusted severity"
+  ]
+}
